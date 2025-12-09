@@ -1,0 +1,12 @@
+version = 0.1
+
+[default.deploy.parameters]
+stack_name = "industrility-backend"
+resolve_s3 = true
+s3_prefix = "industrility-backend"
+capabilities = "CAPABILITY_IAM"
+parameter_overrides = "PineconeIndexHost=\"https://industrility-docs-1m4kgdd.svc.aped-4627-b74a.pinecone.io\""
+image_repositories = []
+
+[default.global.parameters]
+region = "ap-south-1"

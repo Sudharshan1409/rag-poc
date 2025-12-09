@@ -1,0 +1,23 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-frontend-dev-516b4-authRole",
+      "UnauthRoleArn": "arn:aws:iam::290452190657:role/amplify-frontend-dev-516b4-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::290452190657:role/amplify-frontend-dev-516b4-authRole",
+      "Region": "ap-south-1",
+      "DeploymentBucketName": "amplify-frontend-dev-516b4-deployment",
+      "UnauthRoleName": "amplify-frontend-dev-516b4-unauthRole",
+      "StackName": "amplify-frontend-dev-516b4",
+      "StackId": "arn:aws:cloudformation:ap-south-1:290452190657:stack/amplify-frontend-dev-516b4/b2e5fec0-ce23-11f0-ad5c-0a2463a83fab",
+      "AmplifyAppId": "d1m9dfisyydvom"
+    },
+    "categories": {
+      "hosting": {
+        "amplifyhosting": {
+          "appId": "d1m9dfisyydvom",
+          "type": "manual"
+        }
+      }
+    }
+  }
+}

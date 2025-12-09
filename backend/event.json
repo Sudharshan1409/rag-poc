@@ -1,0 +1,14 @@
+{
+  "Records": [
+    {
+      "s3": {
+        "bucket": {
+          "name": "industrility-docs-290452190657-ap-south-1"
+        },
+        "object": {
+          "key": "Auma_Matic_Instruction.pdf"
+        }
+      }
+    }
+  ]
+}
